@@ -7,7 +7,6 @@ taking animal drawing requests for whiteboard or if your strawpage gimmicks work
 
 https://nautacea.straw.page/
 
-https://srkw.carrd.co/#learnmore
 
 
 ![til](https://files.catbox.moe/g279fq.gif)
