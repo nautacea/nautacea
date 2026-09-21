@@ -5,7 +5,7 @@ enthusiast of killer whales, marine science and conservation, & extinct fauna
 
 &nbsp;
 
-![](https://files.catbox.moe/tfdtag.gif)
+![](https://file.garden/arCIr9S9xv-O-UpE/fishing%20line%20orcas.gif)
 
 
 
